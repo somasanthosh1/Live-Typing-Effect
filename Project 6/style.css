@@ -1,0 +1,16 @@
+input {
+  width: 600px;
+  height: 100px;
+  color: white;
+  background-color: red;
+  border: 10px solid rgb(35, 145, 167);
+}
+
+input::placeholder {
+  font-weight: bold;
+  font-size: 40px;
+  color: white;
+}
+div {
+  text-align: center;
+}
